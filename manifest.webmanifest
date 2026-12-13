@@ -1,1 +1,16 @@
-
+{
+  "name": "جدول طاعتي",
+  "short_name": "طاعتي",
+  "description": "جدول أسبوعي لمتابعة الطاعات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6fa",
+  "theme_color": "#ffe8f2",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
