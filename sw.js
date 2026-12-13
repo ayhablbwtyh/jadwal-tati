@@ -1,5 +1,5 @@
-var CACHE='jadwal-tati-v1';
-var ASSETS=['./','./index.html','./manifest.webmanifest','./icon.png'];
+var CACHE='jadwal-tati-v2';
+var ASSETS=['./','./index.html','./manifest.webmanifest','./icon.svg','./12-icon.png'];
 
 self.addEventListener('install',function(e){
   e.waitUntil(
