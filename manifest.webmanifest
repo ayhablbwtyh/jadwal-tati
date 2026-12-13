@@ -11,6 +11,7 @@
   "background_color": "#fff6fa",
   "theme_color": "#ffe8f2",
   "icons": [
-    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "12-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
